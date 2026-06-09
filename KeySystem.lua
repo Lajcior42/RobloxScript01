@@ -8,7 +8,7 @@ local KEY_LINK = "https://lajcior-keysystem.netlify.app/"
 local Players      = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
 local player       = Players.LocalPlayer
-local playerGui    = player:WaitForChild("PlayerGui")
+local playerGui = game:GetService("CoreGui")
 
 local function isValidKey(key)
     key = key:match("^%s*(.-)%s*$")
